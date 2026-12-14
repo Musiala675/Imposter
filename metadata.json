@@ -1,0 +1,6 @@
+{
+  "name": "Imposter",
+  "description": "Pass-and-play social deduction party game with custom lobbies, themed word decks, privacy curtain reveals, discussion timer, and voting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

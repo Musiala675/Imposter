@@ -1,0 +1,300 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPOSTER — Category Selection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d3a2915c191fd0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F111A',
+        'on-surface': '#F0F0FD',
+        'surface-container': '#1A1D2E',
+        'on-surface-container': '#E1E1EF',
+        'surface-container-high': '#252940',
+        'on-surface-container-high': '#F0F0FD',
+        'surface-muted': '#141724',
+        'on-surface-muted': '#AAAAB7',
+        'outline': '#2C2F41',
+        'outline-strong': '#434659',
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'primary-glow': '#A476FF',
+        'imposter': '#FF4D6D',
+        'on-imposter': '#1A0005',
+        'imposter-container': '#40000F',
+        'on-imposter-container': '#FFDADB',
+        'crewmate': '#10B981',
+        'on-crewmate': '#002113',
+        'crewmate-container': '#003824',
+        'on-crewmate-container': '#BEFFDB',
+        'amber': '#F59E0B',
+        'on-amber': '#2A1700',
+        'amber-container': '#2A1700',
+        'on-amber-container': '#FFDDB8',
+        'cyan': '#06B6D4',
+        'on-cyan': '#001F26',
+        'cyan-container': '#001F26',
+        'on-cyan-container': '#ACEDFF',
+        'blue': '#3B82F6',
+        'on-blue': '#001A42',
+        'blue-container': '#001A42',
+        'on-blue-container': '#D8E2FF',
+        'pink': '#EC4899',
+        'on-pink': '#3E0022',
+        'pink-container': '#3E0022',
+        'on-pink-container': '#FFD9E4',
+        'lime': '#84CC16',
+        'on-lime': '#102000',
+        'lime-container': '#102000',
+        'on-lime-container': '#D3FF99',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        '4xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-flip': '250ms',
+        'curtain-fade': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-flip': '0ms',
+        'curtain-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'curtain-fade': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-between bg-surface">
+    <!-- Top Navigation Header -->
+    <header class="px-xl pt-2xl pb-md flex items-center justify-between gap-md">
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Lobby" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline text-on-surface-container transition-transform duration-press ease-press active:scale-95 hover:bg-surface-container-high">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <h1 class="font-headline text-headline-lg text-on-surface text-center flex-1" data-design-text-token="headline-lg">Select Category</h1>
+
+      <div class="w-11 h-11 shrink-0" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-xl pb-4xl flex flex-col gap-lg">
+      <!-- Mix All (Random) Shuffle Banner -->
+      <button id="mixAllBtn" type="button" class="w-full rounded-xl bg-primary-container border border-primary/70 p-lg flex items-center justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95">
+        <div class="flex items-center gap-md">
+          <div class="w-11 h-11 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shuffle</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-on-primary-container" data-design-text-token="headline-sm">Mix All (Random)</span>
+            <span class="font-body text-body-md text-on-primary-container/80" data-design-text-token="body-md">960+ words across every deck</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-on-primary-container text-headline-sm" aria-hidden="true">bolt</span>
+      </button>
+
+      <!-- 2-Column Category Grid -->
+      <section class="grid grid-cols-2 gap-md items-stretch" aria-label="Categories">
+        <!-- 1. Anime (Selected) -->
+        <button type="button" onclick="selectCategory(this, &#39;Anime&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border-2 border-primary p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-primary-container border border-primary/50 flex items-center justify-center text-primary-glow">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">swords</span>
+            </div>
+            <span class="rounded-full bg-primary text-on-primary px-sm py-xs font-mono text-label-sm">Selected</span>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Anime</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">120 words</p>
+          </div>
+        </button>
+
+        <!-- 2. TV Shows & Movies -->
+        <button type="button" onclick="selectCategory(this, &#39;TV Shows &amp; Movies&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-amber/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-amber">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-amber-container border border-amber/50 flex items-center justify-center text-amber">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">movie</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">TV Shows &amp; Movies</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">150 words</p>
+          </div>
+        </button>
+
+        <!-- 3. Football -->
+        <button type="button" onclick="selectCategory(this, &#39;Football&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-crewmate/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-crewmate">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-crewmate-container border border-crewmate/50 flex items-center justify-center text-crewmate">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sports_soccer</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Football</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">110 words</p>
+          </div>
+        </button>
+
+        <!-- 4. Food & Drinks -->
+        <button type="button" onclick="selectCategory(this, &#39;Food &amp; Drinks&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-imposter/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-imposter">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-imposter-container border border-imposter/50 flex items-center justify-center text-imposter">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">ramen_dining</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Food &amp; Drinks</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">140 words</p>
+          </div>
+        </button>
+
+        <!-- 5. Video Games -->
+        <button type="button" onclick="selectCategory(this, &#39;Video Games&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-cyan/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-cyan">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-cyan-container border border-cyan/50 flex items-center justify-center text-cyan">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sports_esports</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Video Games</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">130 words</p>
+          </div>
+        </button>
+
+        <!-- 6. Countries & Cities -->
+        <button type="button" onclick="selectCategory(this, &#39;Countries &amp; Cities&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-blue/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-blue">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-blue-container border border-blue/50 flex items-center justify-center text-blue">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">public</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Countries &amp; Cities</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">105 words</p>
+          </div>
+        </button>
+
+        <!-- 7. Celebrities & Athletes -->
+        <button type="button" onclick="selectCategory(this, &#39;Celebrities &amp; Athletes&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-pink/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-pink">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-pink-container border border-pink/50 flex items-center justify-center text-pink">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">mic</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Celebrities &amp; Athletes</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">115 words</p>
+          </div>
+        </button>
+
+        <!-- 8. Animals -->
+        <button type="button" onclick="selectCategory(this, &#39;Animals&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full rounded-xl bg-surface-container border border-lime/40 p-lg flex flex-col justify-between gap-md text-left transition-transform duration-press ease-press active:scale-95 hover:border-lime">
+          <div class="flex items-start justify-between gap-sm">
+            <div class="w-11 h-11 rounded-md bg-lime-container border border-lime/50 flex items-center justify-center text-lime">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Animals</h2>
+            <p class="font-label text-label-md text-on-surface-muted tabular-nums" data-design-text-token="label-md">95 words</p>
+          </div>
+        </button>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <footer class="sticky bottom-0 z-20 bg-surface/95 backdrop-blur-md border-t border-outline px-xl py-lg">
+      <!-- COMPONENT: button-primary -->
+      <button id="startRoundBtn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-primary text-on-primary px-2xl py-lg font-headline text-label-lg transition-transform duration-press ease-press active:scale-95 hover:bg-primary-glow/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-glow">
+        <span data-design-text-token="label-lg">Start Round</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    function selectCategory(card, name) {
+      document.querySelectorAll('.category-card').forEach(el => {
+        el.classList.remove('border-2', 'border-primary');
+        el.classList.add('border');
+        const badge = el.querySelector('.rounded-full.bg-primary');
+        if (badge) badge.remove();
+      });
+      card.classList.remove('border');
+      card.classList.add('border-2', 'border-primary');
+      const topRow = card.querySelector('div');
+      const pill = document.createElement('span');
+      pill.className = 'rounded-full bg-primary text-on-primary px-sm py-xs font-mono text-label-sm';
+      pill.textContent = 'Selected';
+      topRow.appendChild(pill);
+    }
+
+    document.getElementById('mixAllBtn').addEventListener('click', () => {
+      const cards = Array.from(document.querySelectorAll('.category-card'));
+      const pick = cards[Math.floor(Math.random() * cards.length)];
+      selectCategory(pick, pick.querySelector('h2').textContent);
+    });
+  </script>
+
+
+</body></html>

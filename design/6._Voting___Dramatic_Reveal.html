@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPOSTER — Voting &amp; Dramatic Reveal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d3a2915c191fd0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F111A',
+        'on-surface': '#F0F0FD',
+        'surface-container': '#1A1D2E',
+        'on-surface-container': '#E1E1EF',
+        'surface-container-high': '#252940',
+        'on-surface-container-high': '#F0F0FD',
+        'surface-muted': '#141724',
+        'on-surface-muted': '#AAAAB7',
+        'outline': '#2C2F41',
+        'outline-strong': '#434659',
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'primary-glow': '#A476FF',
+        'imposter': '#FF4D6D',
+        'on-imposter': '#1A0005',
+        'imposter-container': '#40000F',
+        'on-imposter-container': '#FFDADB',
+        'crewmate': '#10B981',
+        'on-crewmate': '#002113',
+        'crewmate-container': '#003824',
+        'on-crewmate-container': '#BEFFDB',
+        'amber': '#F59E0B',
+        'on-amber': '#2A1700',
+        'amber-container': '#2A1700',
+        'on-amber-container': '#FFDDB8',
+        'cyan': '#06B6D4',
+        'on-cyan': '#001F26',
+        'cyan-container': '#001F26',
+        'on-cyan-container': '#ACEDFF',
+        'blue': '#3B82F6',
+        'on-blue': '#001A42',
+        'blue-container': '#001A42',
+        'on-blue-container': '#D8E2FF',
+        'pink': '#EC4899',
+        'on-pink': '#3E0022',
+        'pink-container': '#3E0022',
+        'on-pink-container': '#FFD9E4',
+        'lime': '#84CC16',
+        'on-lime': '#102000',
+        'lime-container': '#102000',
+        'on-lime-container': '#D3FF99',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        '4xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-flip': '250ms',
+        'curtain-fade': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-flip': '0ms',
+        'curtain-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'curtain-fade': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-between bg-surface">
+    <!-- Header -->
+    <header class="px-xl pt-2xl pb-md flex flex-col gap-xs">
+      <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Who is the Imposter?</h1>
+      <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Tap a player to cast your group&#39;s final vote.</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-xl pb-4xl flex flex-col gap-xl">
+      <!-- Player Avatar Voting Grid -->
+      <section class="grid grid-cols-2 gap-md items-stretch" aria-label="Player Votes">
+        <!-- Sarah -->
+        <button type="button" onclick="selectVote(this)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="vote-card h-full rounded-xl bg-surface-container border border-outline p-lg flex flex-col gap-md text-left transition-transform duration-press active:scale-95 hover:border-primary/60">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="w-10 h-10 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-headline-sm">S</span>
+            <span class="radio-ring w-5 h-5 rounded-full border-2 border-outline-strong inline-flex items-center justify-center"></span>
+          </div>
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Sarah</span>
+            <span class="font-mono text-label-sm text-on-surface-muted tabular-nums">0 votes</span>
+          </div>
+        </button>
+
+        <!-- Omar -->
+        <button type="button" onclick="selectVote(this)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="vote-card h-full rounded-xl bg-surface-container border border-outline p-lg flex flex-col gap-md text-left transition-transform duration-press active:scale-95 hover:border-primary/60">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="w-10 h-10 rounded-full bg-cyan text-on-cyan inline-flex items-center justify-center font-headline text-headline-sm">O</span>
+            <span class="radio-ring w-5 h-5 rounded-full border-2 border-outline-strong inline-flex items-center justify-center"></span>
+          </div>
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Omar</span>
+            <span class="font-mono text-label-sm text-on-surface-muted tabular-nums">1 vote</span>
+          </div>
+        </button>
+
+        <!-- Layla -->
+        <button type="button" onclick="selectVote(this)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="vote-card h-full rounded-xl bg-surface-container border border-outline p-lg flex flex-col gap-md text-left transition-transform duration-press active:scale-95 hover:border-primary/60">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="w-10 h-10 rounded-full bg-pink text-on-pink inline-flex items-center justify-center font-headline text-headline-sm">L</span>
+            <span class="radio-ring w-5 h-5 rounded-full border-2 border-outline-strong inline-flex items-center justify-center"></span>
+          </div>
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Layla</span>
+            <span class="font-mono text-label-sm text-on-surface-muted tabular-nums">0 votes</span>
+          </div>
+        </button>
+
+        <!-- Tariq (Selected / Most Voted) -->
+        <button type="button" onclick="selectVote(this)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="vote-card h-full rounded-xl bg-surface-container border-2 border-imposter p-lg flex flex-col gap-md text-left transition-transform duration-press active:scale-95">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="w-10 h-10 rounded-full bg-imposter text-on-imposter inline-flex items-center justify-center font-headline text-headline-sm">T</span>
+            <span class="radio-ring w-5 h-5 rounded-full border-2 border-imposter bg-imposter inline-flex items-center justify-center">
+              <span class="w-2 h-2 rounded-full bg-on-imposter"></span>
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Tariq</span>
+            <span class="font-mono text-label-sm text-imposter tabular-nums">3 votes</span>
+          </div>
+        </button>
+
+        <!-- Noor -->
+        <button type="button" onclick="selectVote(this)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="vote-card h-full rounded-xl bg-surface-container border border-outline p-lg flex flex-col gap-md text-left transition-transform duration-press active:scale-95 hover:border-primary/60">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="w-10 h-10 rounded-full bg-crewmate text-on-crewmate inline-flex items-center justify-center font-headline text-headline-sm">N</span>
+            <span class="radio-ring w-5 h-5 rounded-full border-2 border-outline-strong inline-flex items-center justify-center"></span>
+          </div>
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Noor</span>
+            <span class="font-mono text-label-sm text-on-surface-muted tabular-nums">1 vote</span>
+          </div>
+        </button>
+      </section>
+
+      <!-- Dramatic Reveal Spotlight Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-container border-2 border-imposter/80 p-xl flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-md">
+          <div class="flex items-center gap-md">
+            <div class="w-12 h-12 rounded-full bg-imposter text-on-imposter flex items-center justify-center font-headline text-headline-md shrink-0">T</div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-imposter uppercase tracking-widest" data-design-text-token="label-sm">The Imposter Was...</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Tariq</h2>
+            </div>
+          </div>
+          <span class="rounded-full bg-crewmate-container border border-crewmate/60 text-on-crewmate-container px-md py-xs font-headline text-label-md" data-design-text-token="label-md">
+            Attack on Titan
+          </span>
+        </div>
+
+        <!-- Imposter's Final Guess -->
+        <div class="flex flex-col gap-sm pt-sm border-t border-outline">
+          <div class="flex items-center justify-between gap-sm">
+            <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Imposter&#39;s Final Guess</span>
+            <span id="guessStatus" class="font-label text-label-sm text-on-surface-muted">Steal the win!</span>
+          </div>
+          <div class="grid grid-cols-2 gap-sm">
+            <button type="button" onclick="pickGuess(this, false)" class="guess-opt rounded-md bg-surface-muted border border-outline px-md py-sm font-label text-label-md text-on-surface text-left hover:border-primary">Naruto</button>
+            <button type="button" onclick="pickGuess(this, true)" class="guess-opt rounded-md bg-surface-muted border border-outline px-md py-sm font-label text-label-md text-on-surface text-left hover:border-primary">Attack on Titan</button>
+            <button type="button" onclick="pickGuess(this, false)" class="guess-opt rounded-md bg-surface-muted border border-outline px-md py-sm font-label text-label-md text-on-surface text-left hover:border-primary">One Piece</button>
+            <button type="button" onclick="pickGuess(this, false)" class="guess-opt rounded-md bg-surface-muted border border-outline px-md py-sm font-label text-label-md text-on-surface text-left hover:border-primary">Death Note</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <footer class="sticky bottom-0 z-20 bg-surface/95 backdrop-blur-md border-t border-outline px-xl py-lg">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-primary text-on-primary px-2xl py-lg font-headline text-label-lg transition-transform duration-press ease-press active:scale-95 hover:bg-primary-glow/90">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">replay</span>
+        <span data-design-text-token="label-lg">Play Again</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    function selectVote(card) {
+      document.querySelectorAll('.vote-card').forEach(el => {
+        el.classList.remove('border-2', 'border-imposter');
+        el.classList.add('border', 'border-outline');
+        const ring = el.querySelector('.radio-ring');
+        ring.className = 'radio-ring w-5 h-5 rounded-full border-2 border-outline-strong inline-flex items-center justify-center';
+        ring.innerHTML = '';
+      });
+      card.classList.remove('border', 'border-outline');
+      card.classList.add('border-2', 'border-imposter');
+      const ring = card.querySelector('.radio-ring');
+      ring.className = 'radio-ring w-5 h-5 rounded-full border-2 border-imposter bg-imposter inline-flex items-center justify-center';
+      ring.innerHTML = '<span class="w-2 h-2 rounded-full bg-on-imposter"></span>';
+    }
+
+    function pickGuess(btn, isCorrect) {
+      const status = document.getElementById('guessStatus');
+      document.querySelectorAll('.guess-opt').forEach(el => {
+        el.classList.remove('border-crewmate', 'bg-crewmate-container', 'text-on-crewmate-container', 'border-imposter', 'bg-imposter-container', 'text-on-imposter-container');
+      });
+      if (isCorrect) {
+        btn.classList.add('border-crewmate', 'bg-crewmate-container', 'text-on-crewmate-container');
+        status.textContent = 'Imposter Stole the Win!';
+        status.className = 'font-label text-label-sm text-imposter';
+      } else {
+        btn.classList.add('border-imposter', 'bg-imposter-container', 'text-on-imposter-container');
+        status.textContent = 'Crewmates Win!';
+        status.className = 'font-label text-label-sm text-crewmate';
+      }
+    }
+  </script>
+
+
+</body></html>

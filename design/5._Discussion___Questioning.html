@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPOSTER — Discussion &amp; Questioning Round</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d3a2915c191fd0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F111A',
+        'on-surface': '#F0F0FD',
+        'surface-container': '#1A1D2E',
+        'on-surface-container': '#E1E1EF',
+        'surface-container-high': '#252940',
+        'on-surface-container-high': '#F0F0FD',
+        'surface-muted': '#141724',
+        'on-surface-muted': '#AAAAB7',
+        'outline': '#2C2F41',
+        'outline-strong': '#434659',
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'primary-glow': '#A476FF',
+        'imposter': '#FF4D6D',
+        'on-imposter': '#1A0005',
+        'imposter-container': '#40000F',
+        'on-imposter-container': '#FFDADB',
+        'crewmate': '#10B981',
+        'on-crewmate': '#002113',
+        'crewmate-container': '#003824',
+        'on-crewmate-container': '#BEFFDB',
+        'amber': '#F59E0B',
+        'on-amber': '#2A1700',
+        'amber-container': '#2A1700',
+        'on-amber-container': '#FFDDB8',
+        'cyan': '#06B6D4',
+        'on-cyan': '#001F26',
+        'cyan-container': '#001F26',
+        'on-cyan-container': '#ACEDFF',
+        'blue': '#3B82F6',
+        'on-blue': '#001A42',
+        'blue-container': '#001A42',
+        'on-blue-container': '#D8E2FF',
+        'pink': '#EC4899',
+        'on-pink': '#3E0022',
+        'pink-container': '#3E0022',
+        'on-pink-container': '#FFD9E4',
+        'lime': '#84CC16',
+        'on-lime': '#102000',
+        'lime-container': '#102000',
+        'on-lime-container': '#D3FF99',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        '4xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-flip': '250ms',
+        'curtain-fade': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-flip': '0ms',
+        'curtain-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'curtain-fade': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-between bg-surface">
+    <!-- Header with Category Badge -->
+    <header class="px-xl pt-2xl pb-md flex items-center justify-between gap-md">
+      <div class="flex flex-col gap-xs">
+        <span class="font-label text-label-sm text-on-surface-muted uppercase tracking-widest">Round 1</span>
+        <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Discussion</h1>
+      </div>
+
+      <!-- COMPONENT: chip-with-icon -->
+      <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-xs rounded-full bg-primary-container border border-primary/60 text-on-primary-container px-md py-xs font-label text-label-md">
+        <span class="material-symbols-outlined text-primary-glow text-body-md" aria-hidden="true">swords</span>
+        <span data-design-text-token="label-md">Anime</span>
+      </span>
+    </header>
+
+    <!-- Main Content: Circular Timer & Suggested Pairings -->
+    <main class="flex-1 px-xl pb-4xl flex flex-col items-center justify-center gap-2xl">
+      <!-- Circular Countdown Timer -->
+      <section class="flex flex-col items-center gap-lg">
+        <div class="relative w-48 h-48 flex items-center justify-center">
+          <svg class="w-48 h-48 -rotate-90" viewBox="0 0 180 180" aria-hidden="true">
+            <circle cx="90" cy="90" r="80" stroke="#2C2F41" stroke-width="10" fill="none"></circle>
+            <circle id="timerRing" cx="90" cy="90" r="80" stroke="#7C3AED" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="502.65" stroke-dashoffset="0" style="transform-box: fill-box; transform-origin: center;"></circle>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center gap-xs">
+            <span id="timerDisplay" class="font-mono text-mono-lg-mobile text-on-surface tabular-nums" data-design-text-token="mono-lg-mobile">03:00</span>
+            <span class="font-label text-label-sm text-on-surface-muted uppercase tracking-widest">Time Left</span>
+          </div>
+        </div>
+
+        <!-- Pause / Reset Controls -->
+        <div class="flex items-center gap-md">
+          <button id="pauseTimerBtn" type="button" class="inline-flex items-center gap-xs rounded-full bg-surface-container border border-outline-strong text-on-surface px-lg py-sm font-headline text-label-md transition-transform duration-press active:scale-95 hover:bg-surface-container-high">
+            <span id="pauseIcon" class="material-symbols-outlined text-body-lg" aria-hidden="true">pause</span>
+            <span id="pauseText" data-design-text-token="label-md">Pause</span>
+          </button>
+
+          <button id="resetTimerBtn" type="button" aria-label="Reset timer" class="inline-flex items-center gap-xs rounded-full bg-surface-container border border-outline text-on-surface-muted px-lg py-sm font-headline text-label-md transition-transform duration-press active:scale-95 hover:text-on-surface hover:border-outline-strong">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-md">Reset</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Suggested Pairings Card -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-xl bg-surface-container border border-outline p-xl flex flex-col items-center text-center gap-lg">
+        <header class="flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-primary-glow uppercase tracking-widest" data-design-text-token="label-sm">Suggested Pairings</span>
+          <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Ask one clever question—don&#39;t be obvious</p>
+        </header>
+
+        <div class="w-full rounded-lg bg-surface-muted border border-outline px-lg py-lg flex items-center justify-center gap-md">
+          <span id="askerAvatar" class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-label-md shrink-0">S</span>
+          <p id="pairText" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Sarah asks Omar</p>
+          <span id="targetAvatar" class="w-9 h-9 rounded-full bg-cyan text-on-cyan inline-flex items-center justify-center font-headline text-label-md shrink-0">O</span>
+        </div>
+
+        <footer class="w-full">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="nextPairBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface px-xl py-md font-headline text-label-lg transition-transform duration-press ease-press active:scale-95 hover:border-primary">
+            <span class="material-symbols-outlined text-headline-sm text-primary-glow" aria-hidden="true">shuffle</span>
+            <span data-design-text-token="label-lg">Next Question Pair</span>
+          </button>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <footer class="sticky bottom-0 z-20 bg-surface/95 backdrop-blur-md border-t border-outline px-xl py-lg">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-primary text-on-primary px-2xl py-lg font-headline text-label-lg transition-transform duration-press ease-press active:scale-95 hover:bg-primary-glow/90">
+        <span data-design-text-token="label-lg">Start Voting</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    const totalSeconds = 180;
+    let remaining = 180;
+    let running = true;
+    const circumference = 502.65;
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerRing = document.getElementById('timerRing');
+    const pauseIcon = document.getElementById('pauseIcon');
+    const pauseText = document.getElementById('pauseText');
+
+    function renderTimer() {
+      const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+      const s = String(remaining % 60).padStart(2, '0');
+      timerDisplay.textContent = `${m}:${s}`;
+      const progress = (totalSeconds - remaining) / totalSeconds;
+      timerRing.setAttribute('stroke-dashoffset', (progress * circumference).toFixed(2));
+    }
+
+    setInterval(() => {
+      if (running && remaining > 0) {
+        remaining--;
+        renderTimer();
+      }
+    }, 1000);
+
+    document.getElementById('pauseTimerBtn').addEventListener('click', () => {
+      running = !running;
+      pauseIcon.textContent = running ? 'pause' : 'play_arrow';
+      pauseText.textContent = running ? 'Pause' : 'Resume';
+    });
+
+    document.getElementById('resetTimerBtn').addEventListener('click', () => {
+      remaining = totalSeconds;
+      renderTimer();
+    });
+
+    const pairs = [
+      { a: 'Sarah', ac: 'bg-primary text-on-primary', b: 'Omar', bc: 'bg-cyan text-on-cyan' },
+      { a: 'Omar', ac: 'bg-cyan text-on-cyan', b: 'Layla', bc: 'bg-pink text-on-pink' },
+      { a: 'Layla', ac: 'bg-pink text-on-pink', b: 'Tariq', bc: 'bg-amber text-on-amber' },
+      { a: 'Tariq', ac: 'bg-amber text-on-amber', b: 'Noor', bc: 'bg-crewmate text-on-crewmate' },
+      { a: 'Noor', ac: 'bg-crewmate text-on-crewmate', b: 'Sarah', bc: 'bg-primary text-on-primary' }
+    ];
+    let pairIdx = 0;
+
+    document.getElementById('nextPairBtn').addEventListener('click', () => {
+      pairIdx = (pairIdx + 1) % pairs.length;
+      const p = pairs[pairIdx];
+      document.getElementById('pairText').textContent = `${p.a} asks ${p.b}`;
+      const askerEl = document.getElementById('askerAvatar');
+      askerEl.className = `w-9 h-9 rounded-full ${p.ac} inline-flex items-center justify-center font-headline text-label-md shrink-0`;
+      askerEl.textContent = p.a.charAt(0);
+      const targetEl = document.getElementById('targetAvatar');
+      targetEl.className = `w-9 h-9 rounded-full ${p.bc} inline-flex items-center justify-center font-headline text-label-md shrink-0`;
+      targetEl.textContent = p.b.charAt(0);
+    });
+  </script>
+
+
+</body></html>

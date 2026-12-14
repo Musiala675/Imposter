@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPOSTER — Home &amp; Lobby Setup</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d3a2915c191fd0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0F111A',
+        'on-surface': '#F0F0FD',
+        'surface-container': '#1A1D2E',
+        'on-surface-container': '#E1E1EF',
+        'surface-container-high': '#252940',
+        'on-surface-container-high': '#F0F0FD',
+        'surface-muted': '#141724',
+        'on-surface-muted': '#AAAAB7',
+        'outline': '#2C2F41',
+        'outline-strong': '#434659',
+        'primary': '#7C3AED',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#25005A',
+        'on-primary-container': '#EADDFF',
+        'primary-glow': '#A476FF',
+        'imposter': '#FF4D6D',
+        'on-imposter': '#1A0005',
+        'imposter-container': '#40000F',
+        'on-imposter-container': '#FFDADB',
+        'crewmate': '#10B981',
+        'on-crewmate': '#002113',
+        'crewmate-container': '#003824',
+        'on-crewmate-container': '#BEFFDB',
+        'amber': '#F59E0B',
+        'on-amber': '#2A1700',
+        'amber-container': '#2A1700',
+        'on-amber-container': '#FFDDB8',
+        'cyan': '#06B6D4',
+        'on-cyan': '#001F26',
+        'cyan-container': '#001F26',
+        'on-cyan-container': '#ACEDFF',
+        'blue': '#3B82F6',
+        'on-blue': '#001A42',
+        'blue-container': '#001A42',
+        'on-blue-container': '#D8E2FF',
+        'pink': '#EC4899',
+        'on-pink': '#3E0022',
+        'pink-container': '#3E0022',
+        'on-pink-container': '#FFD9E4',
+        'lime': '#84CC16',
+        'on-lime': '#102000',
+        'lime-container': '#102000',
+        'on-lime-container': '#D3FF99',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        '4xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'card-flip': '250ms',
+        'curtain-fade': '200ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'card-flip': '0ms',
+        'curtain-fade': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'card-flip': 'cubic-bezier(0.2, 0, 0, 1)',
+        'curtain-fade': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-between bg-surface">
+    <!-- Top Header -->
+    <header class="px-xl pt-2xl pb-lg flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <div class="w-11 h-11 rounded-md bg-primary-container border border-primary/60 flex items-center justify-center text-primary-glow">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 9.5C4 7.5 7.5 6 12 6C16.5 6 20 7.5 20 9.5V12.5C20 16.5 16.5 19 12 19C7.5 19 4 16.5 4 12.5V9.5Z" stroke="currentColor" stroke-width="2"></path>
+            <path d="M7.5 12C8.5 11.2 9.8 11.2 10.5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M13.5 12C14.2 11.2 15.5 11.2 16.5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M10 15.5H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface tracking-widest leading-none">IMPOSTER</h1>
+          <span class="font-label text-label-sm text-on-surface-muted tracking-widest uppercase">Pass &amp; Play Party</span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button id="howToPlayBtn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="How to Play" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline text-on-surface-container transition-transform duration-press ease-press active:scale-95 hover:bg-surface-container-high hover:border-outline-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-glow">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">help</span>
+      </button>
+    </header>
+
+    <!-- Main Lobby Content -->
+    <main class="flex-1 px-xl pb-4xl flex flex-col gap-xl">
+      <!-- Players Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-container border border-outline p-xl flex flex-col gap-lg">
+        <header class="flex items-center justify-between gap-md">
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Players</h2>
+            <p class="font-body text-body-md text-on-surface-muted text-balance" data-design-text-token="body-md">Pass one phone around the circle</p>
+          </div>
+          <!-- COMPONENT: chip-action -->
+          <span id="playerCountPill" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-xs rounded-full bg-primary-container border border-primary/50 text-on-primary-container px-md py-xs font-mono text-label-md tabular-nums shrink-0">
+            <span data-design-text-token="label-md">5 Players</span>
+          </span>
+        </header>
+
+        <!-- Interactive Player Chips List -->
+        <div id="playerChipsList" class="flex flex-wrap gap-sm">
+          <!-- Sarah -->
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md">
+            <span class="w-7 h-7 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-label-md">S</span>
+            <span data-design-text-token="label-md">Sarah</span>
+            <button type="button" onclick="removePlayer(this)" aria-label="Remove Sarah" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+
+          <!-- Omar -->
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md">
+            <span class="w-7 h-7 rounded-full bg-cyan text-on-cyan inline-flex items-center justify-center font-headline text-label-md">O</span>
+            <span data-design-text-token="label-md">Omar</span>
+            <button type="button" onclick="removePlayer(this)" aria-label="Remove Omar" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+
+          <!-- Layla -->
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md">
+            <span class="w-7 h-7 rounded-full bg-pink text-on-pink inline-flex items-center justify-center font-headline text-label-md">L</span>
+            <span data-design-text-token="label-md">Layla</span>
+            <button type="button" onclick="removePlayer(this)" aria-label="Remove Layla" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+
+          <!-- Tariq -->
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md">
+            <span class="w-7 h-7 rounded-full bg-amber text-on-amber inline-flex items-center justify-center font-headline text-label-md">T</span>
+            <span data-design-text-token="label-md">Tariq</span>
+            <button type="button" onclick="removePlayer(this)" aria-label="Remove Tariq" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+
+          <!-- Noor -->
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md">
+            <span class="w-7 h-7 rounded-full bg-crewmate text-on-crewmate inline-flex items-center justify-center font-headline text-label-md">N</span>
+            <span data-design-text-token="label-md">Noor</span>
+            <button type="button" onclick="removePlayer(this)" aria-label="Remove Noor" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span>
+            </button>
+          </span>
+        </div>
+
+        <!-- Add Player Input Bar -->
+        <form id="addPlayerForm" class="flex items-center gap-sm pt-xs">
+          <label for="newPlayerInput" class="sr-only">Add Player Name</label>
+          <input id="newPlayerInput" type="text" maxlength="16" placeholder="+ Add Player" class="flex-1 min-w-0 rounded-full bg-surface-muted border border-outline px-lg py-md font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-0">
+          <button type="submit" aria-label="Add player" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high border border-outline-strong text-on-surface shrink-0 transition-transform duration-press ease-press active:scale-95 hover:border-primary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">add</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Imposter Count Stepper Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-container border border-outline p-xl flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-md">
+          <div class="flex items-center gap-md">
+            <div class="w-10 h-10 rounded-md bg-imposter-container border border-imposter/40 flex items-center justify-center text-imposter shrink-0">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">theater_comedy</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Imposter Count</h2>
+              <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Hidden among players</span>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-md rounded-full bg-surface-muted border border-outline p-xs">
+            <button id="decImposter" type="button" aria-label="Decrease imposter count" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface inline-flex items-center justify-center transition-transform duration-press active:scale-95 hover:border hover:border-outline-strong">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">remove</span>
+            </button>
+            <span id="imposterCountVal" class="font-mono text-mono-md text-imposter tabular-nums w-5 text-center" data-design-text-token="mono-md">1</span>
+            <button id="incImposter" type="button" aria-label="Increase imposter count" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface inline-flex items-center justify-center transition-transform duration-press active:scale-95 hover:border hover:border-outline-strong">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+
+        <p id="imposterWarning" class="font-label text-label-md text-on-imposter-container bg-imposter-container/60 border border-imposter/30 rounded-md px-md py-sm flex items-center gap-sm" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-imposter text-body-lg shrink-0" aria-hidden="true">info</span>
+          <span>1 Imposter is ideal for 4–6 players.</span>
+        </p>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Primary CTA -->
+    <footer class="sticky bottom-0 z-20 bg-surface/95 backdrop-blur-md border-t border-outline px-xl py-lg">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-primary text-on-primary px-2xl py-lg font-headline text-label-lg transition-transform duration-press ease-press active:scale-95 hover:bg-primary-glow/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-glow">
+        <span data-design-text-token="label-lg">Choose Category →</span>
+      </button>
+    </footer>
+
+    <!-- How to Play Modal -->
+    <div id="howToPlayModal" hidden class="fixed inset-0 z-50 bg-surface/90 backdrop-blur-md flex items-center justify-center p-xl">
+      <div class="w-full max-w-sm rounded-xl bg-surface-container border border-outline-strong p-2xl flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-md">
+          <h3 class="font-headline text-headline-md text-on-surface">How to Play</h3>
+          <button id="closeModalBtn" type="button" aria-label="Close" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <ol class="flex flex-col gap-md font-body text-body-md text-on-surface-container list-decimal list-inside">
+          <li>Pass the phone around so everyone sees their secret role.</li>
+          <li>Crewmates get the secret word. The Imposter only sees the category.</li>
+          <li>Take turns asking one-sentence questions without giving the word away.</li>
+          <li>Vote on who the Imposter is—if caught, they get one final guess to steal the win!</li>
+        </ol>
+        <button id="gotItModalBtn" type="button" class="w-full rounded-full bg-primary text-on-primary py-md font-headline text-label-lg">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const avatarColors = [
+      'bg-primary text-on-primary',
+      'bg-cyan text-on-cyan',
+      'bg-pink text-on-pink',
+      'bg-amber text-on-amber',
+      'bg-crewmate text-on-crewmate',
+      'bg-blue text-on-blue'
+    ];
+    let colorIdx = 5;
+
+    function updatePlayerCount() {
+      const count = document.querySelectorAll('#playerChipsList > span').length;
+      document.querySelector('#playerCountPill span').textContent = count + (count === 1 ? ' Player' : ' Players');
+    }
+
+    function removePlayer(btn) {
+      const list = document.getElementById('playerChipsList');
+      if (list.children.length <= 3) return;
+      btn.closest('span[data-component-type="chip"]').remove();
+      updatePlayerCount();
+    }
+
+    document.getElementById('addPlayerForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const input = document.getElementById('newPlayerInput');
+      const name = input.value.trim();
+      if (!name) return;
+      const colorClass = avatarColors[colorIdx % avatarColors.length];
+      colorIdx++;
+      const chip = document.createElement('span');
+      chip.setAttribute('data-component-id', 'chip-input');
+      chip.setAttribute('data-component-type', 'chip');
+      chip.setAttribute('data-component-variant', 'input');
+      chip.className = 'inline-flex items-center gap-sm rounded-full bg-surface-container-high border border-outline-strong text-on-surface pl-xs pr-sm py-xs font-label text-label-md';
+      chip.innerHTML = `<span class="w-7 h-7 rounded-full ${colorClass} inline-flex items-center justify-center font-headline text-label-md">${name.charAt(0).toUpperCase()}</span><span data-design-text-token="label-md"></span><button type="button" onclick="removePlayer(this)" aria-label="Remove ${name}" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-surface-muted hover:text-imposter hover:bg-imposter-container transition-colors"><span class="material-symbols-outlined text-body-md" aria-hidden="true">close</span></button>`;
+      chip.querySelector('[data-design-text-token]').textContent = name;
+      document.getElementById('playerChipsList').appendChild(chip);
+      input.value = '';
+      updatePlayerCount();
+    });
+
+    let imposters = 1;
+    const valEl = document.getElementById('imposterCountVal');
+    const warnEl = document.getElementById('imposterWarning').querySelector('span:last-child');
+    document.getElementById('decImposter').addEventListener('click', () => {
+      if (imposters > 1) imposters--;
+      valEl.textContent = imposters;
+      warnEl.textContent = imposters === 1 ? '1 Imposter is ideal for 4–6 players.' : `${imposters} Imposters raise the stakes for 7+ players.`;
+    });
+    document.getElementById('incImposter').addEventListener('click', () => {
+      if (imposters < 3) imposters++;
+      valEl.textContent = imposters;
+      warnEl.textContent = imposters === 1 ? '1 Imposter is ideal for 4–6 players.' : `${imposters} Imposters raise the stakes for 7+ players.`;
+    });
+
+    const modal = document.getElementById('howToPlayModal');
+    document.getElementById('howToPlayBtn').addEventListener('click', () => modal.hidden = false);
+    document.getElementById('closeModalBtn').addEventListener('click', () => modal.hidden = true);
+    document.getElementById('gotItModalBtn').addEventListener('click', () => modal.hidden = true);
+  </script>
+
+
+</body></html>
